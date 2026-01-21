@@ -1,0 +1,82 @@
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Modern Card Style */
+.modern-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  border: 1px solid #e2e8f0;
+  padding: 1.5rem;
+  margin: 2rem auto;
+  max-width: 1400px;
+  /* Wide but contained */
+}
+
+/* DataTable Customizations */
+.p-datatable .p-datatable-thead>tr>th {
+  background: #f8fafc;
+  color: #475569;
+  font-weight: 600;
+  border-bottom: 2px solid #e2e8f0;
+  padding: 1rem;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.p-datatable .p-datatable-tbody>tr {
+  transition: background-color 0.2s;
+}
+
+.p-datatable .p-datatable-tbody>tr>td {
+  padding: 1rem;
+  border-bottom: 1px solid #f1f5f9;
+  color: #334155;
+}
+
+.p-datatable.p-datatable-striped .p-datatable-tbody>tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.p-datatable .p-datatable-tbody>tr:hover {
+  background-color: #f1f5f9 !important;
+  /* Force hover override */
+}
+
+/* Pagination Customization */
+.p-paginator {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 1rem;
+}
+
+.p-paginator .p-paginator-pages .p-paginator-page.p-highlight {
+  background: #3b82f6;
+  color: white;
+  border-radius: 6px;
+}
+
+/* Overlay Panel styling */
+.custom-overlay {
+  border-radius: 12px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+}
+
+/* Title Styling */
+.app-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.025em;
+  margin-bottom: 0.5rem;
+}
+
+.app-subtitle {
+  color: #64748b;
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+}
